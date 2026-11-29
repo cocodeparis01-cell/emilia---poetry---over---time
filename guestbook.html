@@ -1,63 +1,291 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en-AU">
 <head>
-<title>Guestbook</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reader's Corner | Poetry Over Time</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   background: #0b0b0b;
   color: #f5f5f5;
   font-family: Georgia, serif;
   text-align: center;
-  padding: 50px;
+  margin: 0;
+  padding: 30px 20px;
+  line-height: 1.6;
 }
-h1 { color: #d4af37; }
-a { color: #d4af37; }
+
+main {
+  max-width: 650px;
+  margin: auto;
+}
+
+h1, h2, a {
+  color: #d4af37;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  color: #d4af37;
+  font-style: italic;
+  font-size: 1.2em;
+}
+
+form {
+  text-align: left;
+  background: #151515;
+  border: 1px solid #66552b;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+label {
+  display: block;
+  color: #d4af37;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  border: 1px solid #777;
+  border-radius: 5px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #d4af37;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #f5f5f5;
+  font-size: 0.95em;
+}
+
+input[type="checkbox"] {
+  accent-color: #d4af37;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #66552b;
+  margin: 30px 0;
+}
+
+button {
+  background: #d4af37;
+  color: #0b0b0b;
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 25px;
+}
+
+button:hover {
+  background: #e8ca60;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.privacy {
+  color: #bbbbbb;
+  font-size: 0.85em;
+  text-align: center;
+}
+
+#status {
+  color: #d4af37;
+  text-align: center;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 0.8em;
+  color: #999999;
+}
 </style>
 </head>
+
 <body>
+<main>
 
-<h1>Guestbook</h1>
-<p>Welcome to the Poetry Over Time Guestbook.</p>
+<h1>Reader's Corner</h1>
 
-<p>Whether a poem has made you smile, stirred a memory,
-or given you something to think about,
-I'd love to hear from you.</p>
-
-<p>You can leave a message below, even as a guest,
-without creating an account. Simply choose
-"I'd rather post as a guest" when prompted.</p>
-
-  <p> 
-  Thank you for visiting Poetry Over Time.
-  </p>
-  <p> 
-  <a href="index.html">Back to Home</a>
+<p class="tagline">
+Words travel. I would love to know where they land.
 </p>
 
-<div id="disqus_thread"></div>
+<p>
+Has a poem stirred a memory, touched your heart,
+or simply made you smile?
+I'd love to hear from you.
+</p>
+
+<p>No registration required. Just a little moment of your time.</p>
+
+<p><a href="index.html">Back to Home</a></p>
+
+<form id="reader-form"
+      action="https://formspree.io/f/xrpqvrwp"
+      method="POST">
+
+<label for="email">Your email address (required)</label>
+<input type="email" id="email" name="email"
+       placeholder="Your email address"
+       autocomplete="email" required>
+
+<label for="name">Your name (optional)</label>
+<input type="text" id="name" name="name"
+       placeholder="Your first name">
+
+<label for="location">Where in the world are you? (optional)</label>
+<input type="text" id="location" name="location"
+       placeholder="Town or country">
+
+<label for="message">Your thoughts</label>
+<textarea id="message" name="message"
+          placeholder="I'd love to hear from you..."></textarea>
+
+<label class="choice">
+<input type="checkbox" name="permission_to_publish" value="yes">
+You may publish my message in Reader's Corner.
+</label>
+
+<hr>
+
+<h2>Between the Slices</h2>
+
+<p class="tagline">
+Poetry doesn't end when the last page is turned.
+</p>
+
+<p>
+Join me between publications for new poems,
+artwork, intriguing puzzles, clues, challenges
+and glimpses into my forthcoming books.
+</p>
+
+<label class="choice">
+<input type="checkbox" id="subscribe"
+       name="newsletter_consent" value="yes">
+Yes, please keep me informed about new poems,
+artwork, puzzles and future publications.
+</label>
+
+<button type="submit" id="send-button">
+Send my message
+</button>
+
+<p id="status" role="status" aria-live="polite"></p>
+
+<p class="privacy">
+Your email address will not be displayed publicly.
+It will be used to respond to your correspondence
+and, only with your permission, to send updates.
+Submissions are processed and stored by Formspree.
+You can unsubscribe from updates at any time.
+</p>
+
+</form>
+
+<p class="tagline">
+A little inspiration, a little intrigue,
+and perhaps something unexpected.
+</p>
+
+<p><a href="puzzles.html">Visit our Puzzle Room</a></p>
+
+<p><a href="index.html">Back to Home</a></p>
+
+<footer>
+&copy; Emilia S. Neale. All poems, images and
+accompanying artwork are protected by copyright.
+</footer>
+
+</main>
 
 <script>
-var disqus_config = function () {
-this.page.url = "https://poetryovertime.au/guestbook.html";
-this.page.identifier = "guestbook";
-};
+const form = document.getElementById("reader-form");
+const status = document.getElementById("status");
+const button = document.getElementById("send-button");
 
-(function() {
-var d = document, s = d.createElement('script');
-s.src = 'https://poetryovertime-disqus-com.disqus.com/embed.js';
-s.setAttribute('data-timestamp', +new Date());
-(d.head || d.body).appendChild(s);
-})();
+form.addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const message = document.getElementById("message").value.trim();
+  const subscribe = document.getElementById("subscribe").checked;
+
+  if (!message && !subscribe) {
+    status.textContent =
+      "Please leave a message or subscribe to Between the Slices.";
+    return;
+  }
+
+  button.disabled = true;
+  status.textContent = "Sending your message...";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: {
+        "Accept": "application/json"
+      }
+    });
+
+    if (response.ok) {
+      status.textContent =
+        "Thank you for being part of Poetry Over Time. Your submission has been received.";
+      form.reset();
+    } else {
+      status.textContent =
+        "Your message could not be sent. Please try again.";
+    }
+  } catch (error) {
+    status.textContent =
+      "There was a connection problem. Please try again.";
+  } finally {
+    button.disabled = false;
+  }
+});
 </script>
 
-<noscript>
-Please enable JavaScript to view comments.
-</noscript>
-
-  
-
-<p style="margin-top:40px; font-size:0.8em; color:#999999;">
-&copy; Emilia S. Neale. All poems, images and accompanying artwork are protected by copyright.
-</p>  
 </body>
 </html>
