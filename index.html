@@ -110,6 +110,28 @@ nav {
   margin: 18px auto;
 }
 
+.book-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  margin: 25px auto;
+}
+
+.book-cover {
+  display: block;
+  width: 36%;
+  max-width: 340px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.book-description {
+  flex: 1;
+  min-width: 0;
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 3px;
@@ -233,6 +255,16 @@ footer {
     font-size: 2.1em;
   }
 
+  .book-layout {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .book-cover {
+    width: 85%;
+    max-width: 320px;
+  }
+
   nav {
     gap: 10px 18px;
   }
@@ -294,6 +326,14 @@ to see from an entirely different perspective.
 
 <h2>Slices of Life</h2>
 
+<div class="book-layout">
+
+<img src="IMG_2544(2).jpeg"
+     class="book-cover"
+     alt="Slices of Life book cover by Emilia S. Neale">
+
+<div class="book-description">
+
 <p class="tagline">
 Every life has its own story. Every moment, its own meaning.
 </p>
@@ -314,6 +354,9 @@ one very personal collection.
 <a class="button" href="shop.html">
 Discover the book
 </a>
+
+</div>
+</div>
 
 </section>
 
