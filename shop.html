@@ -1,31 +1,400 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en-AU">
 <head>
-<title>Shop</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Bookshop | Poetry Over Time</title>
+
 <style>
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   background: #0b0b0b;
   color: #f5f5f5;
   font-family: Georgia, serif;
   text-align: center;
-  padding: 50px;
+  margin: 0;
+  padding: 25px 20px;
+  line-height: 1.7;
 }
-h1 { color: #d4af37; }
-a { color: #d4af37; }
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1, h2, h3, a {
+  color: #d4af37;
+}
+
+h1 {
+  font-size: clamp(2.2em, 6vw, 3.2em);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  width: 100px;
+  max-width: 35%;
+}
+
+.tagline {
+  color: #d4af37;
+  font-style: italic;
+  font-size: 1.2em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 25px;
+  padding: 18px 0;
+  margin: 25px 0;
+  border-top: 1px solid #66552b;
+  border-bottom: 1px solid #66552b;
+}
+
+.book-intro {
+  background: linear-gradient(135deg, #1d2915, #10140e);
+  border: 1px solid #8b793d;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 35px 0;
+}
+
+.book-layout {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.book-cover {
+  width: 38%;
+  max-width: 340px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.description {
+  flex: 1;
+  min-width: 0;
+}
+
+.description h2 {
+  font-size: 2.5em;
+  margin: 10px 0;
+}
+
+.editions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin: 35px 0;
+}
+
+.edition {
+  background: #151515;
+  border: 1px solid #66552b;
+  border-radius: 12px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.deluxe {
+  background: linear-gradient(135deg, #202b18, #151912);
+  border: 1px solid #d4af37;
+}
+
+.eyebrow {
+  color: #d4af37;
+  font-size: 0.8em;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.price {
+  color: #d4af37;
+  font-size: 2em;
+  margin: 15px 0;
+}
+
+.details {
+  text-align: left;
+  max-width: 320px;
+  margin: 15px auto 25px;
+  padding-left: 24px;
+  flex-grow: 1;
+}
+
+.details li {
+  margin: 10px 0;
+}
+
+.button {
+  display: inline-block;
+  background: #d4af37;
+  color: #0b0b0b;
+  font-weight: bold;
+  padding: 13px 22px;
+  border-radius: 5px;
+  margin: 12px auto;
+}
+
+.button:hover {
+  background: #edd071;
+  color: #0b0b0b;
+  text-decoration: none;
+}
+
+.small-note {
+  color: #bbbbbb;
+  font-size: 0.85em;
+}
+
+.art-shop {
+  background: #151515;
+  border: 1px solid #66552b;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px 0;
+}
+
+.closing {
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+footer {
+  border-top: 1px solid #66552b;
+  padding: 25px 0;
+  color: #999999;
+  font-size: 0.8em;
+}
+
+@media (max-width: 650px) {
+
+  .book-layout {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .book-cover {
+    width: 90%;
+    max-width: 320px;
+  }
+
+  .editions {
+    grid-template-columns: 1fr;
+  }
+
+  .book-intro {
+    padding: 20px;
+  }
+
+  .description h2 {
+    font-size: 2em;
+  }
+
+}
+
 </style>
 </head>
 
 <body>
+<main>
 
-<h1>Shop</h1>
+<header>
+
+<a href="index.html">
+<img src="poticon.png"
+     class="logo"
+     alt="Poetry Over Time logo">
+</a>
+
+<h1>The Bookshop</h1>
+
+<p class="tagline">
+A little piece of life to take home.
+</p>
+
+</header>
+
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="gallery.html">Poetry &amp; Art</a>
+<a href="puzzles.html">Puzzles</a>
+<a href="guestbook.html">Reader's Corner</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="book-intro">
+
+<div class="book-layout">
+
+<img src="IMG_2544(2).jpeg"
+     class="book-cover"
+     alt="Slices of Life by Emilia S. Neale">
+
+<div class="description">
+
+<p class="eyebrow">An illustrated collection of poetry</p>
+
+<h2>Slices of Life</h2>
+
+<p class="tagline">By Emilia S. Neale</p>
 
 <p>
-<a href="https://poetryovertime.etsy.com" target="_blank">
-Visit my Etsy Shop
-</a>
+Life is made up of countless moments.
+Some bring laughter, others sadness,
+and some invite us to question the world
+in which we live.
 </p>
+
+<p>
+Through poetry, accompanying artwork
+and intriguing puzzles, Slices of Life
+invites you to explore these moments,
+one slice at a time.
+</p>
+
+</div>
+</div>
+
+</section>
+
+<h2>Choose Your Edition</h2>
+
+<div class="editions">
+
+<section class="edition deluxe">
+
+<p class="eyebrow">Locally printed in Australia</p>
+
+<h2>The Deluxe Edition</h2>
+
+<p class="tagline">
+For those who appreciate the finer details.
+</p>
+
+<p class="price">$60 AUD</p>
+
+<ul class="details">
+<li>Beautiful silk interior paper.</li>
+<li>Rich, full-colour illustrations.</li>
+<li>High-quality local printing.</li>
+<li>Available directly from the author.</li>
+<li>Signed copies available on request.</li>
+</ul>
+
+<a class="button" href="contact.html">
+Order the Deluxe Edition
+</a>
+
+<p class="small-note">
+Please enquire about availability,
+delivery and postage.
+</p>
+
+</section>
+
+<section class="edition">
+
+<p class="eyebrow">Available through Amazon</p>
+
+<h2>The Amazon Edition</h2>
+
+<p class="tagline">
+Enjoy the journey, wherever you are.
+</p>
+
+<ul class="details">
+<li>Illustrated paperback.</li>
+<li>Premium colour printing.</li>
+<li>Matte cover finish.</li>
+<li>Online ordering through Amazon.</li>
+</ul>
+
+<a class="button" href="contact.html">
+Enquire about the Amazon Edition
+</a>
+
+<p class="small-note">
+Amazon pricing and delivery may vary
+according to your location.
+</p>
+
+</section>
+
+</div>
+
+<section class="art-shop">
+
+<p class="eyebrow">Beyond the written word</p>
+
+<h2>Artwork &amp; Prints</h2>
+
+<p>
+Perhaps an image has caught your eye,
+stirred a memory or awakened your imagination.
+</p>
+
+<p>
+Discover selected artwork from my creative
+collection through my Etsy shop.
+</p>
+
+<a class="button"
+   href="https://poetryovertime.etsy.com"
+   target="_blank"
+   rel="noopener noreferrer">
+
+Visit my Etsy Shop
+
+</a>
+
+</section>
+
+<section class="closing">
+
+<p class="tagline">
+Poetry doesn't end when the last page is turned.
+</p>
+
+<p>
+Join Between the Slices for new poetry,
+artwork, puzzles, clues and news of
+forthcoming publications.
+</p>
+
+<a class="button" href="guestbook.html#subscribe">
+Join my readership
+</a>
 
 <p><a href="index.html">Back to Home</a></p>
 
+</section>
+
+<footer>
+
+&copy; Emilia S. Neale. All poems, images and
+accompanying artwork are protected by copyright.
+
+</footer>
+
+</main>
 </body>
 </html>
