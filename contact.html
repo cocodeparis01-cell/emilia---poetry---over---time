@@ -1,33 +1,435 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en-AU">
 <head>
-<title>Contact</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact & Orders | Poetry Over Time</title>
+
 <style>
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   background: #0b0b0b;
   color: #f5f5f5;
   font-family: Georgia, serif;
   text-align: center;
-  padding: 50px;
+  margin: 0;
+  padding: 25px 20px;
+  line-height: 1.7;
 }
-h1 { color: #d4af37; }
-a { color: #d4af37; }
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1, h2, h3, a {
+  color: #d4af37;
+}
+
+h1 {
+  font-size: clamp(2em, 6vw, 3em);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  width: 100px;
+  max-width: 35%;
+}
+
+.tagline {
+  color: #d4af37;
+  font-style: italic;
+  font-size: 1.2em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 25px;
+  padding: 18px 0;
+  margin: 25px 0;
+  border-top: 1px solid #66552b;
+  border-bottom: 1px solid #66552b;
+}
+
+.panel {
+  background: #151515;
+  border: 1px solid #66552b;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 30px auto;
+}
+
+.order-panel {
+  background: linear-gradient(135deg, #202b18, #151912);
+  border-color: #d4af37;
+}
+
+.book-cover {
+  width: 220px;
+  max-width: 85%;
+  border-radius: 5px;
+  margin: 15px auto;
+}
+
+.price {
+  color: #d4af37;
+  font-size: 1.8em;
+}
+
+form {
+  max-width: 600px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  color: #d4af37;
+  margin: 20px 0 7px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  background: #0b0b0b;
+  color: #f5f5f5;
+  border: 1px solid #8b793d;
+  border-radius: 5px;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #d4af37;
+}
+
+.button {
+  display: inline-block;
+  background: #d4af37;
+  color: #0b0b0b;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  font-size: 1em;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 5px;
+  margin: 15px auto;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #edd071;
+  text-decoration: none;
+}
+
+.submit-area {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.small-note {
+  color: #bbbbbb;
+  font-size: 0.85em;
+}
+
+footer {
+  border-top: 1px solid #66552b;
+  padding: 25px 0;
+  color: #999999;
+  font-size: 0.8em;
+}
+
+@media (max-width: 650px) {
+
+  .panel {
+    padding: 20px;
+  }
+
+}
+
 </style>
 </head>
 
 <body>
+<main>
 
-<h1>Contact</h1>
+<header>
 
-<p>For enquiries about poems, framed prints, or commissions:</p>
+<a href="index.html">
+<img src="poticon.png"
+     class="logo"
+     alt="Poetry Over Time logo">
+</a>
+
+<h1>Contact &amp; Orders</h1>
+
+<p class="tagline">
+Every conversation begins with a few words.
+</p>
+
+</header>
+
+<nav aria-label="Main navigation">
+
+<a href="index.html">Home</a>
+<a href="shop.html">The Bookshop</a>
+<a href="gallery.html">Poetry &amp; Art</a>
+<a href="puzzles.html">Puzzles</a>
+<a href="guestbook.html">Reader's Corner</a>
+
+</nav>
+
+<section class="panel order-panel" id="order">
+
+<h2>Order Your Deluxe Edition</h2>
+
+<img src="IMG_2544(2).jpeg"
+     class="book-cover"
+     alt="Slices of Life by Emilia S. Neale">
+
+<h2>Slices of Life</h2>
+
+<p class="tagline">
+A little piece of life to take home.
+</p>
+
+<p class="price">$60 AUD per copy</p>
 
 <p>
+Beautifully printed in Australia on silk paper,
+with full-colour illustrations accompanying
+a collection of poetry and intriguing puzzles.
+</p>
+
+<p>
+Signed copies are available on request,
+whether for yourself or as a special gift.
+</p>
+
+<p>
+Please complete the form below and I will
+contact you personally to confirm availability,
+delivery and payment arrangements.
+</p>
+
+<form action="https://formspree.io/f/xrpqvrwp"
+      method="POST">
+
+<input type="hidden"
+       name="_subject"
+       value="Poetry Over Time - Deluxe Book Order Enquiry">
+
+<input type="hidden"
+       name="enquiry_type"
+       value="Slices of Life - Deluxe Edition">
+
+<label for="order-email">Your email address *</label>
+
+<input type="email"
+       id="order-email"
+       name="email"
+       autocomplete="email"
+       required>
+
+<label for="order-name">Your name *</label>
+
+<input type="text"
+       id="order-name"
+       name="name"
+       autocomplete="name"
+       required>
+
+<label for="quantity">Number of copies *</label>
+
+<input type="number"
+       id="quantity"
+       name="quantity"
+       min="1"
+       value="1"
+       required>
+
+<label for="signed">
+Would you like your book signed?
+</label>
+
+<select id="signed" name="signed_copy">
+
+<option value="Yes">Yes, please</option>
+<option value="No">No, thank you</option>
+
+</select>
+
+<label for="delivery">Preferred delivery method</label>
+
+<select id="delivery" name="delivery">
+
+<option value="Postage">Postal delivery</option>
+<option value="Local collection">Local collection by arrangement</option>
+<option value="Discuss">Please contact me to discuss</option>
+
+</select>
+
+<label for="location">
+Suburb, postcode and country (optional)
+</label>
+
+<input type="text"
+       id="location"
+       name="delivery_location"
+       placeholder="To help estimate postage">
+
+<label for="message">
+Personal dedication or additional requests
+</label>
+
+<textarea id="message"
+          name="message"
+          placeholder="Is this a gift, or would you like a special message written inside your book?"></textarea>
+
+<div class="submit-area">
+
+<button type="submit" class="button">
+Send My Order Enquiry
+</button>
+
+<p class="small-note">
+No payment is required at this stage.
+Postage, where applicable, is additional.
+Your order is subject to confirmation.
+</p>
+
+<p class="small-note">
+Your information will be used to respond
+to your enquiry and arrange your order.
+</p>
+
+</div>
+
+</form>
+
+</section>
+
+<section class="panel">
+
+<h2>General Enquiries</h2>
+
+<p>
+I welcome your enquiries about poetry,
+artwork, framed prints, commissions
+and forthcoming publications.
+</p>
+
+<form action="https://formspree.io/f/xrpqvrwp"
+      method="POST">
+
+<input type="hidden"
+       name="_subject"
+       value="Poetry Over Time - General Enquiry">
+
+<input type="hidden"
+       name="enquiry_type"
+       value="General Enquiry">
+
+<label for="general-email">Your email address *</label>
+
+<input type="email"
+       id="general-email"
+       name="email"
+       autocomplete="email"
+       required>
+
+<label for="general-name">Your name</label>
+
+<input type="text"
+       id="general-name"
+       name="name"
+       autocomplete="name">
+
+<label for="general-topic">Your enquiry concerns</label>
+
+<select id="general-topic" name="topic">
+
+<option>Poetry</option>
+<option>Artwork and prints</option>
+<option>Photography</option>
+<option>Commissions</option>
+<option>Book enquiries</option>
+<option>Something else</option>
+
+</select>
+
+<label for="general-message">Your message *</label>
+
+<textarea id="general-message"
+          name="message"
+          required></textarea>
+
+<div class="submit-area">
+
+<button type="submit" class="button">
+Send My Message
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<section class="panel">
+
+<h2>Prefer to email me directly?</h2>
+
+<p>
+
 <a href="mailto:poetryovertime@gmail.com">
 poetryovertime@gmail.com
 </a>
+
 </p>
 
-<p><a href="index.html">Back to Home</a></p>
+<p class="tagline">
+I look forward to hearing from you.
+</p>
 
+<p>Emilia S. Neale</p>
+
+</section>
+
+<p>
+<a href="shop.html">Return to the Bookshop</a>
+</p>
+
+<p>
+<a href="index.html">Back to Home</a>
+</p>
+
+<footer>
+
+&copy; Emilia S. Neale. All rights reserved.
+
+</footer>
+
+</main>
 </body>
 </html>
