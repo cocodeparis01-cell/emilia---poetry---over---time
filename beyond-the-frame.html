@@ -1,1 +1,678 @@
 
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Beyond the Frame | Poetry Over Time</title>
+
+<meta name="description"
+content="Explore paintings, photographs, poetry and personal reflections with Australian author Emilia S. Neale.">
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0b;
+  color: #f5f5f5;
+  font-family: Georgia, serif;
+  text-align: center;
+  margin: 0;
+  padding: 25px 20px;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1, h2, h3, a {
+  color: #d4af37;
+}
+
+h1 {
+  font-size: clamp(2.3em, 6vw, 3.5em);
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.9em;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #f3d978;
+}
+
+.logo {
+  width: 100px;
+  max-width: 35%;
+}
+
+.tagline {
+  color: #d4af37;
+  font-style: italic;
+  font-size: 1.2em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 25px;
+  padding: 18px 0;
+  margin: 25px 0;
+  border-top: 1px solid #66552b;
+  border-bottom: 1px solid #66552b;
+}
+
+.introduction {
+  max-width: 760px;
+  margin: 40px auto;
+  font-size: 1.1em;
+}
+
+.signature {
+  color: #d4af37;
+  font-style: italic;
+}
+
+.eyebrow {
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.8em;
+}
+
+.artwork-section {
+  background: #151515;
+  border: 1px solid #66552b;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px 0;
+}
+
+figure {
+  margin: 25px auto;
+}
+
+.painting {
+  display: block;
+  width: 100%;
+  max-width: 660px;
+  height: auto;
+  margin: 20px auto;
+  border: 3px solid #8b793d;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+figcaption {
+  margin-top: 18px;
+  color: #bbbbbb;
+  font-size: 0.9em;
+}
+
+.artwork-credit {
+  color: #999999;
+  font-size: 0.8em;
+}
+
+.invitation {
+  max-width: 650px;
+  margin: 35px auto;
+  font-style: italic;
+  color: #d4af37;
+  font-size: 1.15em;
+}
+
+details {
+  max-width: 850px;
+  margin: 25px auto;
+  background: #151515;
+  border: 1px solid #8b793d;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+summary {
+  color: #d4af37;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px;
+}
+
+summary:hover {
+  color: #f3d978;
+}
+
+summary:focus-visible {
+  outline: 2px solid #d4af37;
+}
+
+.poem {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 35px 25px;
+  background: #f9f7ef;
+  color: #222222;
+  border-radius: 5px;
+  font-size: 1.15em;
+  line-height: 1.8;
+}
+
+.poem h2 {
+  color: #354327;
+}
+
+.poem p {
+  margin: 0 0 25px;
+}
+
+.poem .poet {
+  color: #354327;
+  font-style: italic;
+  margin-top: 30px;
+}
+
+.reflection {
+  max-width: 690px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+.reflection h2 {
+  text-align: center;
+}
+
+.reader-panel {
+  background: linear-gradient(135deg, #1d2915, #10140e);
+  border: 1px solid #8b793d;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px auto;
+}
+
+.reader-panel p {
+  max-width: 680px;
+  margin: 20px auto;
+}
+
+.button {
+  display: inline-block;
+  background: #d4af37;
+  color: #0b0b0b;
+  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 5px;
+  margin: 12px 5px;
+}
+
+.button:hover {
+  background: #edd071;
+  color: #0b0b0b;
+  text-decoration: none;
+}
+
+.small-note {
+  font-size: 0.85em;
+  color: #bbbbbb;
+}
+
+.book-connection {
+  border-top: 1px solid #66552b;
+  border-bottom: 1px solid #66552b;
+  padding: 30px 20px;
+  margin: 40px 0;
+}
+
+.book-cover {
+  width: 180px;
+  max-width: 70%;
+  height: auto;
+  border-radius: 5px;
+  margin: 15px auto;
+}
+
+.closing {
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+footer {
+  color: #999999;
+  font-size: 0.8em;
+  padding: 25px 0;
+  border-top: 1px solid #66552b;
+}
+
+@media (max-width: 600px) {
+
+  .artwork-section,
+  .reader-panel {
+    padding: 20px 15px;
+  }
+
+  details {
+    padding: 12px;
+  }
+
+  .poem {
+    padding: 25px 12px;
+    font-size: 1em;
+  }
+
+  nav {
+    gap: 10px 18px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+
+<a href="index.html">
+<img src="poticon.png"
+     class="logo"
+     alt="Poetry Over Time logo">
+</a>
+
+<h1>Beyond the Frame</h1>
+
+<p class="tagline">
+An image is but a slice of life.
+</p>
+
+<p class="tagline">
+What lies beyond its frame is an invitation
+to the imagination.
+</p>
+
+</header>
+
+<nav aria-label="Main navigation">
+
+<a href="index.html">Home</a>
+<a href="shop.html">The Bookshop</a>
+<a href="gallery.html">Poetry &amp; Art</a>
+<a href="beyond-the-frame.html"
+   aria-current="page">Beyond the Frame</a>
+<a href="puzzles.html">Puzzles</a>
+<a href="guestbook.html">Reader's Corner</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<section class="introduction">
+
+<h2>An Invitation to Look Again</h2>
+
+<p>
+Some of us see an image, others take the time
+to look at it, and others venture beyond
+what is immediately visible.
+</p>
+
+<p>
+Through paintings, photographs and other
+visual works, I invite you to share these
+little journeys of observation and imagination.
+</p>
+
+<p>
+What follows is neither an artistic critique
+nor an attempt to determine the artist's
+intentions. It is simply my personal response
+to an image, influenced by my own experiences,
+memories, emotions and imagination.
+</p>
+
+<p>
+You may see something entirely different.
+Indeed, I hope you do.
+</p>
+
+<p>
+My words are not intended to direct your thoughts,
+but rather to encourage you to explore your own.
+</p>
+
+<p class="signature">Emilia S. Neale</p>
+
+</section>
+
+<section class="artwork-section">
+
+<p class="eyebrow">Our First Journey — December 2026</p>
+
+<h2>The Merced River in Yosemite</h2>
+
+<p class="tagline">Albert Bierstadt, 1868</p>
+
+<figure>
+
+<a href="https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_The_Merced_River_in_Yosemite.jpg"
+   target="_blank"
+   rel="noopener noreferrer">
+
+<img class="painting"
+     src="https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_The_Merced_River_in_Yosemite.jpg"
+     alt="Albert Bierstadt's painting of the Merced River in Yosemite, with trees, distant cliffs and a tranquil river landscape.">
+
+</a>
+
+<figcaption>
+
+<em>The Merced River in Yosemite</em><br>
+Albert Bierstadt (1830–1902)<br>
+Oil on canvas, 1868
+
+</figcaption>
+
+</figure>
+
+<p class="artwork-credit">
+Collection of the Minneapolis Institute of Art.<br>
+Gift of Mr. &amp; Mrs. Atherton Bean
+in Memory of Douglas Atherton Bean.<br>
+Public domain reproduction via Wikimedia Commons.
+</p>
+
+<p class="artwork-credit">
+
+<a href="https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_The_Merced_River_in_Yosemite.jpg"
+   target="_blank"
+   rel="noopener noreferrer">
+View the original image source
+</a>
+
+</p>
+
+<div class="invitation">
+
+<p>Take a moment.</p>
+
+<p>Look again.</p>
+
+<p>
+What did you notice this time
+that escaped your attention the first time?
+</p>
+
+<p>
+Allow your imagination to wander before
+discovering where mine has taken me.
+</p>
+
+</div>
+
+</section>
+
+<details>
+
+<summary>Discover my poem — I See It</summary>
+
+<article class="poem">
+
+<h2>I See It</h2>
+
+<p>
+I see it<br>
+I look at it, and<br>
+I'm there.
+</p>
+
+<p>
+I can feel the stillness<br>
+I can smell the air<br>
+The colours that linger<br>
+From the trees so tender.
+</p>
+
+<p>
+The deeper places<br>
+Darker and cooler<br>
+Yet homely and protective too.
+</p>
+
+<p>
+They gather around a<br>
+Breakfast fire<br>
+Silently, patiently waiting<br>
+For bacon to aspire.
+</p>
+
+<p>
+But wait, there's fish on the line!<br>
+Now that's something that<br>
+Will do us just fine.
+</p>
+
+<p>
+The morning mist is now<br>
+Drying away, and<br>
+A new day<br>
+Is appearing before us<br>
+To stay.
+</p>
+
+<p>
+The scene is awakening<br>
+To birds and fish<br>
+As the Merced River<br>
+Flows its ancient route<br>
+To take viewers like me<br>
+Towards unknown future doubts.
+</p>
+
+<p class="poet">Emilia S. Neale</p>
+
+</article>
+
+</details>
+
+<details>
+
+<summary>Behind the Words — A Poet's Reflection</summary>
+
+<article class="reflection">
+
+<h2>Carrying the Moment</h2>
+
+<p>
+When I look at this painting, I find myself
+mentally inhabiting the scene, although I
+remain, in reality, merely its observer.
+</p>
+
+<p>
+The river appears almost still, as though
+it has not quite awakened to the new day.
+There is a sense of reassurance in the
+morning light and the tranquillity of
+the surroundings.
+</p>
+
+<p>
+I imagine travelling on the river
+within a transparent sphere, carrying with
+me the beautiful atmosphere of that early
+morning. It is almost like an amulet,
+something precious that allows me to retain
+the feeling of that moment.
+</p>
+
+<p>
+But the river continues its journey,
+and the day progresses.
+</p>
+
+<p>
+The sun moves, the weather changes, and
+eventually the imaginary sphere bursts.
+The reassurance of the morning gradually
+gives way to the uncertainties of what
+lies ahead.
+</p>
+
+<p>
+Where am I going? How will I get there?
+Will I be safe?
+</p>
+
+<p>
+What began as an imagined journey along
+a river becomes, for me, a reflection
+upon the journey of life itself.
+</p>
+
+<p>
+The painting has not changed.
+My imagination has simply carried me
+beyond the moment captured by the artist.
+</p>
+
+<p class="signature">
+Emilia S. Neale
+</p>
+
+<p class="small-note">
+This reflection describes my personal response
+to the painting, rather than a claim about
+the artist's intended meaning.
+</p>
+
+</article>
+
+</details>
+
+<section class="reader-panel">
+
+<p class="eyebrow">A conversation</p>
+
+<h2>Your Perspective</h2>
+
+<p class="tagline">
+Where did your imagination take you?
+</p>
+
+<p>
+Perhaps you noticed something that I did not.
+Perhaps the painting awakened a memory,
+a feeling or a thought entirely different
+from mine.
+</p>
+
+<p>
+I would love to hear about your experience.
+</p>
+
+<p>
+You do not have to agree with my
+interpretation. Our different perspectives
+are part of what makes this journey
+so interesting.
+</p>
+
+<a class="button" href="guestbook.html">
+Share Your Perspective
+</a>
+
+<p class="small-note">
+Contributions are received privately.
+Please let me know that your message relates
+to Beyond the Frame.
+</p>
+
+<p class="small-note">
+Different opinions are welcome.
+Courtesy and respect for others are
+fundamental to this conversation.
+Messages will not be published without
+your permission and editorial review.
+</p>
+
+</section>
+
+<section class="book-connection">
+
+<p class="eyebrow">Words and Images</p>
+
+<h2>Slices of Life</h2>
+
+<img src="IMG_2544(2).jpeg"
+     class="book-cover"
+     alt="Slices of Life by Emilia S. Neale">
+
+<p>
+In Slices of Life, words inspire images.
+</p>
+
+<p>
+Here, Beyond the Frame,
+images inspire words.
+</p>
+
+<p class="tagline">
+Two journeys, one continuing exploration
+of the world we share.
+</p>
+
+<a class="button" href="shop.html">
+Discover the Book
+</a>
+
+</section>
+
+<section class="closing">
+
+<h2>Between the Slices</h2>
+
+<p class="tagline">
+Our journey continues.
+</p>
+
+<p>
+Join my readership for future editions
+of Beyond the Frame, new poetry,
+artwork, puzzles and news of
+forthcoming publications.
+</p>
+
+<a class="button" href="guestbook.html#subscribe">
+Join My Readership
+</a>
+
+<p>
+<a href="index.html">Return to Poetry Over Time</a>
+</p>
+
+</section>
+
+<footer>
+
+&copy; Emilia S. Neale. All rights reserved
+in original written contributions.<br>
+
+Featured artworks are credited to their
+respective creators and sources.
+
+</footer>
+
+</main>
+</body>
+</html>
