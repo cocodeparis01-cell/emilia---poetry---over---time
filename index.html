@@ -7,7 +7,7 @@
 
 <title>Poetry Over Time | Emilia S. Neale</title>
 
-<meta name="description" content="Explore poetry, artwork, puzzles and Slices of Life by Australian author Emilia S. Neale.">
+<meta name="description" content="Explore poetry, artwork, personal reflections, Beyond the Frame, puzzles and Slices of Life by Australian author Emilia S. Neale.">
 
 <style>
 
@@ -155,6 +155,60 @@ nav {
   text-decoration: none;
 }
 
+/* Beyond the Frame */
+
+.frame-feature {
+  background: linear-gradient(135deg, #1b1913, #111111);
+  border: 1px solid #8b793d;
+  border-radius: 12px;
+  padding: 35px 25px;
+  margin: 35px auto;
+}
+
+.frame-feature h2 {
+  font-size: 2.6em;
+  margin-bottom: 10px;
+}
+
+.frame-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  margin: 25px auto;
+}
+
+.frame-picture {
+  width: 36%;
+  max-width: 300px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.frame-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #8b793d;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.frame-picture figcaption {
+  color: #bbbbbb;
+  font-size: 0.8em;
+  margin-top: 12px;
+}
+
+.frame-description {
+  flex: 1;
+  min-width: 0;
+}
+
+.frame-description p {
+  max-width: 600px;
+  margin: 18px auto;
+}
+
 .sections {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -247,15 +301,18 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .book-feature {
+  .book-feature,
+  .frame-feature {
     padding: 25px 15px;
   }
 
-  .book-feature h2 {
+  .book-feature h2,
+  .frame-feature h2 {
     font-size: 2.1em;
   }
 
-  .book-layout {
+  .book-layout,
+  .frame-layout {
     flex-direction: column;
     gap: 20px;
   }
@@ -263,6 +320,11 @@ footer {
   .book-cover {
     width: 85%;
     max-width: 320px;
+  }
+
+  .frame-picture {
+    width: 85%;
+    max-width: 300px;
   }
 
   nav {
@@ -292,12 +354,15 @@ Words, images and reflections on the world we share.
 </header>
 
 <nav aria-label="Main navigation">
+
 <a href="index.html">Home</a>
-<a href="shop.html">The Book</a>
+<a href="shop.html">The Bookshop</a>
 <a href="gallery.html">Poetry &amp; Art</a>
+<a href="beyond-the-frame.html">Beyond the Frame</a>
 <a href="puzzles.html">Puzzles</a>
 <a href="guestbook.html">Reader's Corner</a>
 <a href="contact.html">Contact</a>
+
 </nav>
 
 <section class="welcome">
@@ -353,6 +418,80 @@ one very personal collection.
 
 <a class="button" href="shop.html">
 Discover the book
+</a>
+
+</div>
+</div>
+
+</section>
+
+<section class="frame-feature">
+
+<p class="eyebrow">
+A new journey of discovery
+</p>
+
+<h2>Beyond the Frame</h2>
+
+<div class="frame-layout">
+
+<figure class="frame-picture">
+
+<a href="beyond-the-frame.html">
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_The_Merced_River_in_Yosemite.jpg"
+     alt="The Merced River in Yosemite by Albert Bierstadt"
+     loading="lazy">
+
+</a>
+
+<figcaption>
+The Merced River in Yosemite<br>
+Albert Bierstadt, 1868<br>
+Public domain — Wikimedia Commons
+</figcaption>
+
+</figure>
+
+<div class="frame-description">
+
+<p class="tagline">
+An image is but a slice of life.
+</p>
+
+<p class="tagline">
+What lies beyond its frame is an invitation
+to the imagination.
+</p>
+
+<p>
+Some of us see an image, others take the time
+to look at it, and others venture beyond
+what is immediately visible.
+</p>
+
+<p>
+Through paintings, photographs, poetry and
+personal reflections, I invite you to share
+these little journeys of discovery.
+</p>
+
+<p>
+You may see something entirely different.
+Indeed, I hope you do.
+</p>
+
+<p class="eyebrow">Our first journey</p>
+
+<h3>Dawn or dusk?</h3>
+
+<p>
+What do you see?
+What makes you think so?
+</p>
+
+<a class="button" href="beyond-the-frame.html">
+Venture Beyond the Frame
 </a>
 
 </div>
@@ -436,7 +575,7 @@ Share your thoughts
 
 </div>
 
-<section class="newsletter">
+<section class="newsletter" id="subscribe">
 
 <p class="eyebrow">An invitation</p>
 
@@ -448,7 +587,8 @@ Poetry doesn't end when the last page is turned.
 
 <p>
 Join me between publications for new poems,
-artwork, intriguing puzzles, clues, challenges
+artwork, journeys Beyond the Frame,
+intriguing puzzles, clues, challenges
 and glimpses into my forthcoming books.
 </p>
 
@@ -462,14 +602,16 @@ Join my readership
 </a>
 
 <p style="font-size:0.9em; color:#bbbbbb;">
-Free to join. No registration required.
+Free to join. No account registration required.
 </p>
 
 </section>
 
 <div class="footer-links">
 
-<a href="shop.html">Book Shop</a>
+<a href="shop.html">The Bookshop</a>
+
+<a href="beyond-the-frame.html">Beyond the Frame</a>
 
 <a href="https://poetryovertime.etsy.com"
    target="_blank"
@@ -492,19 +634,27 @@ Footsteps through these pages:
 <h2>Image Credits</h2>
 
 <p>
-Most images displayed on this website have been
-created using artificial intelligence tools and
-have been selected, edited, or adapted by
-Emilia S. Neale to accompany the poems.
-Some images are original works created
-without AI assistance.
+Many illustrations accompanying my poetry
+have been created using artificial intelligence
+tools and have been selected, edited or adapted
+by Emilia S. Neale.
+Other images include original creative works
+and photographs.
+</p>
+
+<p>
+Historical paintings and other artworks featured
+in Beyond the Frame are credited to their
+respective artists and sources.
 </p>
 
 </section>
 
 <footer>
-&copy; Emilia S. Neale. All poems, images and
-accompanying artwork are protected by copyright.
+
+&copy; Emilia S. Neale. All rights reserved
+in original written contributions.
+
 </footer>
 
 </main>
